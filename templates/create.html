@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Nuevo registro</h2>
+<form action="/save" method="post">
+  <div class="mb-3">
+    <label class="form-label">Nombre</label>
+    <input type="text" class="form-control" name="nombre" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Teléfono</label>
+    <input type="text" class="form-control" name="telefono" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Fecha Nac</label>
+    <input type="date" class="form-control" name="fecha_nac" required>
+  </div>
+  <button type="submit" class="btn btn-primary">Grabar</button>
+</form>
+{% endblock %}
